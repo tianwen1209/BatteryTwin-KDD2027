@@ -270,12 +270,16 @@ If you find BatteryTwin useful in your research, please cite our paper:
 
 ```bibtex
 @inproceedings{zhu2027batterytwin,
-  title     = {BatteryTwin: A Physics-Grounded Digital Twin and Benchmark for Battery Data Curation},
-  author    = {Zhu, Tianwen and Wang, Hao and Du, Yingpeng and Su, Lingzhi and Xu, Yan and Wen, Yonggang},
-  booktitle = {Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining},
-  series    = {KDD '27},
+  author    = {Zhu, Tianwen and Wang, Hao and Du, Yingpeng and
+               Su, Lingzhi and Xu, Yan and Wen, Yonggang},
+  title     = {{BatteryTwin}: A Physics-Grounded Digital Twin and
+               Benchmark for Battery Data Curation},
+  booktitle = {Proceedings of the 33rd ACM SIGKDD Conference on
+               Knowledge Discovery and Data Mining V.1},
   year      = {2027},
   publisher = {Association for Computing Machinery},
-  address   = {San Jose, CA, USA}
+  address   = {San Jose, CA, USA},
+  doi       = {10.1145/3862868.3871299},
+  url       = {https://doi.org/10.1145/3862868.3871299}
 }
 ```
